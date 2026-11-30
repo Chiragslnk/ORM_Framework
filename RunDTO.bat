@@ -1,0 +1,1 @@
+java -cp "lib\mysql-connector-java-8.0.20.jar;classes" com.orm.DTOGenerator target-path:..\..\Ramu\Tanu package-name:kalia.balia

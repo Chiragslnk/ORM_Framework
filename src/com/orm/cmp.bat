@@ -1,0 +1,1 @@
+javac -classpath x:\practices\ORM_Framework\lib\mysql-connector-java-8.0.20.jar;x:\practices\ORM_Framework\classes -d x:\practices\ORM_Framework\classes\ x:\practices\ORM_Framework\src\com\orm\DTOGenerator.java

@@ -1,0 +1,1 @@
+javac -cp x:\practices\ORM_Framework\classes -d x:\practices\ORM_Framework\classes x:\practices\ORM_Framework\src\com\orm\framework\ORMFramework.java
